@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Excellent Taxi Services | Premium Travel</title>
+<meta name="description" content="Excellent Taxi Services - Premium taxi booking, outstation travel, airport transfers and tour packages.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f5f8fa;color:#172b3a}
+header{background:#092b3b;color:white;padding:17px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:21px;font-weight:bold;color:#20c5b5}
+nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{background:linear-gradient(120deg,#092b3b,#087f83);color:white;padding:85px 7%;text-align:center}
+.hero h1{font-size:38px;margin-bottom:18px}
+.hero p{font-size:17px;line-height:1.7}
+.btn{display:inline-block;background:#16b9a9;color:#062b39;padding:14px 25px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:24px;border:0;cursor:pointer}
+section{padding:55px 7%}
+.heading{text-align:center;font-size:29px;margin-bottom:30px;color:#09374a}
+.about{text-align:center;line-height:1.9;max-width:800px;margin:auto}
+.vehicles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.vehicle{background:white;border-radius:12px;padding:25px;text-align:center;box-shadow:0 4px 18px #00000012}
+.vehicle .car{font-size:48px}
+.vehicle h3{margin:14px 0;color:#087f83}
+.booking{background:#eaf4f5}
+form{max-width:650px;margin:auto;background:white;padding:25px;border-radius:12px;box-shadow:0 4px 18px #00000012}
+input,select,textarea{width:100%;padding:13px;margin:8px 0 15px;border:1px solid #ccd8dc;border-radius:6px;font-size:15px}
+label{font-weight:bold;font-size:14px}
+form button{width:100%;font-size:16px}
+.contact{text-align:center;line-height:2}
+footer{background:#092b3b;color:white;text-align:center;padding:25px}
+.whatsapp{position:fixed;bottom:20px;right:18px;background:#20c968;color:white;padding:15px 19px;border-radius:40px;text-decoration:none;font-weight:bold;box-shadow:0 3px 12px #0004}
+@media(max-width:600px){
+.hero h1{font-size:29px}
+header{justify-content:center}
+nav{text-align:center}
+nav a{margin:5px;font-size:12px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🚖 EXCELLENT TAXI SERVICES</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#vehicles">Vehicles</a>
+<a href="#booking">Booking</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>Your Journey, Our Responsibility</h1>
+<p>Premium Taxi Services | Outstation Trips | Airport Transfers<br>
+Comfortable, Safe & Reliable Travel Experience</p>
+<a href="#booking" class="btn">BOOK YOUR RIDE NOW</a>
+</div>
+
+<section id="about">
+<h2 class="heading">About Us</h2>
+<div class="about">
+<p>Welcome to <b>Excellent Taxi Services</b>.</p>
+<p>We provide reliable and comfortable taxi services for local travel, outstation journeys, airport transfers and family tours. Our aim is to make every journey safe, comfortable and memorable.</p>
+</div>
+</section>
+
+<section id="vehicles">
+<h2 class="heading">Our Fleet</h2>
+<div class="vehicles">
+<div class="vehicle">
+<div class="car">🚘</div>
+<h3>Sedan</h3>
+<p>Comfortable travel for small families.</p>
+</div>
+<div class="vehicle">
+<div class="car">🚙</div>
+<h3>SUV</h3>
+<p>Spacious and comfortable journeys.</p>
+</div>
+<div class="vehicle">
+<div class="car">🚐</div>
+<h3>Tempo Traveller</h3>
+<p>Perfect for group tours and trips.</p>
+</div>
+<div class="vehicle">
+<div class="car">🚍</div>
+<h3>Urbania</h3>
+<p>Premium group travel experience.</p>
+</div>
+</div>
+</section>
+
+<section class="booking" id="booking">
+<h2 class="heading">Book Your Taxi</h2>
+<form id="bookingForm">
+<label>First Name</label>
+<input id="first" required placeholder="Enter first name">
+
+<label>Last Name</label>
+<input id="last" required placeholder="Enter last name">
+
+<label>Pickup Location</label>
+<input id="pickup" required placeholder="Enter pickup location">
+
+<label>Drop Location</label>
+<input id="drop" required placeholder="Enter destination">
+
+<label>Journey Date</label>
+<input id="date" type="date" required>
+
+<label>Journey Time</label>
+<input id="time" type="time">
+
+<label>Select Vehicle</label>
+<select id="vehicle" required>
+<option value="">Select Vehicle</option>
+<option>Sedan</option>
+<option>SUV</option>
+<option>Tempo Traveller</option>
+<option>Urbania</option>
+</select>
+
+<label>Additional Description</label>
+<textarea id="description" rows="4" placeholder="Passengers, luggage or any special requirement"></textarea>
+
+<button class="btn" type="submit">BOOK ON WHATSAPP</button>
+</form>
+</section>
+
+<section id="contact">
+<h2 class="heading">Contact Us</h2>
+<div class="contact">
+<p><b>EXCELLENT TAXI SERVICES</b></p>
+<p>📞 7053304145</p>
+<p>📞 8802467515</p>
+<p>📍 Delhi NCR, India</p>
+<a class="btn" href="https://wa.me/917053304145">Contact on WhatsApp</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Excellent Taxi Services. All Rights Reserved.</p>
+<p>Your Journey, Our Responsibility.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/917053304145">WhatsApp</a>
+
+<script>
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+e.preventDefault();
+let msg="NEW TAXI BOOKING - EXCELLENT TAXI SERVICES\n\n"+
+"Name: "+document.getElementById("first").value+" "+document.getElementById("last").value+
+"\nPickup: "+document.getElementById("pickup").value+
+"\nDrop: "+document.getElementById("drop").value+
+"\nDate: "+document.getElementById("date").value+
+"\nTime: "+document.getElementById("time").value+
+"\nVehicle: "+document.getElementById("vehicle").value+
+"\nDetails: "+document.getElementById("description").value;
+window.open("https://wa.me/917053304145?text="+encodeURIComponent(msg),"_blank");
+});
+</script>
+
+</body>
+</html>
