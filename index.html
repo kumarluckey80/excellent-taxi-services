@@ -1,168 +1,114 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Excellent Taxi Services | Premium Travel</title>
-<meta name="description" content="Excellent Taxi Services - Premium taxi booking, outstation travel, airport transfers and tour packages.">
+<meta name="theme-color" content="#062b36">
+<title>CABONLINE.IN | Taxi • Outstation • Tour Packages</title>
+<meta name="description" content="Book reliable local taxi, outstation trips, airport transfers and tour packages with CABONLINE.IN.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#f5f8fa;color:#172b3a}
-header{background:#092b3b;color:white;padding:17px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-size:21px;font-weight:bold;color:#20c5b5}
-nav a{color:white;text-decoration:none;margin:8px;font-size:14px}
-.hero{background:linear-gradient(120deg,#092b3b,#087f83);color:white;padding:85px 7%;text-align:center}
-.hero h1{font-size:38px;margin-bottom:18px}
-.hero p{font-size:17px;line-height:1.7}
-.btn{display:inline-block;background:#16b9a9;color:#062b39;padding:14px 25px;border-radius:7px;text-decoration:none;font-weight:bold;margin-top:24px;border:0;cursor:pointer}
-section{padding:55px 7%}
-.heading{text-align:center;font-size:29px;margin-bottom:30px;color:#09374a}
-.about{text-align:center;line-height:1.9;max-width:800px;margin:auto}
-.vehicles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
-.vehicle{background:white;border-radius:12px;padding:25px;text-align:center;box-shadow:0 4px 18px #00000012}
-.vehicle .car{font-size:48px}
-.vehicle h3{margin:14px 0;color:#087f83}
-.booking{background:#eaf4f5}
-form{max-width:650px;margin:auto;background:white;padding:25px;border-radius:12px;box-shadow:0 4px 18px #00000012}
-input,select,textarea{width:100%;padding:13px;margin:8px 0 15px;border:1px solid #ccd8dc;border-radius:6px;font-size:15px}
-label{font-weight:bold;font-size:14px}
-form button{width:100%;font-size:16px}
-.contact{text-align:center;line-height:2}
-footer{background:#092b3b;color:white;text-align:center;padding:25px}
-.whatsapp{position:fixed;bottom:20px;right:18px;background:#20c968;color:white;padding:15px 19px;border-radius:40px;text-decoration:none;font-weight:bold;box-shadow:0 3px 12px #0004}
-@media(max-width:600px){
-.hero h1{font-size:29px}
-header{justify-content:center}
-nav{text-align:center}
-nav a{margin:5px;font-size:12px}
-}
+:root{--navy:#062b36;--navy2:#031f2a;--teal:#08c5b5;--teal2:#00a99d;--ink:#092b3a;--muted:#526675;--pale:#effafa;--line:#d5e9e9;--gold:#f5c84c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f2f8f9;color:var(--ink);font-family:Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1440px,96%);margin:auto}
+.topbar{background:linear-gradient(110deg,var(--navy2),#073d49);color:#fff;border-bottom:1px solid rgba(12,213,198,.35)}
+.head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:17px 2.2% 12px}.brand{display:flex;align-items:center;gap:12px;min-width:260px}.brandmark{width:62px;height:42px;position:relative;display:grid;place-items:center}.brandmark svg{width:64px;height:45px}.brandname{font:900 clamp(22px,3.2vw,38px)/1 Montserrat,sans-serif;letter-spacing:-1.4px;font-style:italic;white-space:nowrap}.brandname span{color:var(--teal)}.tagline{font-size:13px;letter-spacing:.8px;margin:7px 0 0 2px;color:#d7eff0}.contacts{display:flex;align-items:center;gap:clamp(12px,2.5vw,34px);font-weight:800}.contact{display:flex;align-items:center;gap:10px;font-size:clamp(13px,1.6vw,20px);white-space:nowrap}.contact small{display:block;font-size:11px;color:#c7e6e8;font-weight:600}.circle{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#04bfb3;font-size:22px;color:#00323c}.circle.wh{background:#0aa95d}
+.nav{display:flex;align-items:center;justify-content:flex-end;gap:5px;padding:0 2% 12px}.nav a{padding:12px 17px;border-radius:24px;color:#edfafa;font-weight:800;font-size:14px}.nav a:hover,.nav a.active{background:linear-gradient(135deg,#12d7c7,#00a99c);color:#042c35}.menu{display:none;background:none;border:1px solid #47717a;color:white;border-radius:10px;padding:8px 12px;font-size:22px}
+.hero{min-height:410px;position:relative;overflow:hidden;color:white;background:linear-gradient(90deg,rgba(2,35,47,.97) 0%,rgba(2,43,55,.88) 31%,rgba(2,43,55,.18) 64%,rgba(2,43,55,.02) 100%),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:80px;background:linear-gradient(0deg,rgba(0,167,157,.65),transparent);pointer-events:none}.hero-inner{position:relative;z-index:1;min-height:410px;display:flex;align-items:center;padding:45px 4.5%}.hero-copy{max-width:510px}.eyebrow{color:#70eee2;text-transform:uppercase;font-size:12px;font-weight:900;letter-spacing:2px}.hero h1{font:900 clamp(34px,4.4vw,58px)/1.08 Montserrat,sans-serif;margin:14px 0 18px;letter-spacing:-1.8px}.hero h1 span{color:#14d5c6}.goldline{height:4px;width:135px;background:var(--gold);border-radius:5px;margin:0 0 20px;transform:skewX(-25deg)}.hero p{font-size:clamp(15px,1.5vw,19px);line-height:1.55;max-width:440px;color:#eefbfc;margin:0 0 24px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:30px;padding:13px 22px;font:800 15px Manrope;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.btn.primary{background:linear-gradient(135deg,#16d8c8,#00a99d);color:#052c35;box-shadow:0 8px 24px #00b7aa55}.btn.light{background:#fff;color:#073440}.trust{display:flex;gap:0;margin-top:25px;max-width:530px}.trust div{flex:1;text-align:center;border-right:1px solid #a5c9ca;padding:0 12px;font-size:12px;font-weight:800}.trust div:last-child{border:0}.trust b{display:block;font-size:22px;margin-bottom:4px;color:#75f2e5}
+.section{padding:24px 0 10px}.section-title{text-align:center;margin:0 0 17px}.section-title h2{font:900 clamp(25px,3vw,34px) Montserrat;margin:0;color:#082d3b}.section-title p{margin:7px 0 0;color:var(--muted);font-size:14px}.title-line{display:flex;align-items:center;justify-content:center;gap:14px}.title-line:before,.title-line:after{content:"";width:55px;height:4px;border-radius:5px;background:var(--teal)}
+.main-grid{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:15px;align-items:start;margin-top:-2px}.leftcol{min-width:0}.panel{background:#fff;border:1px solid #e1eeee;border-radius:18px;box-shadow:0 8px 24px rgba(4,45,56,.08);padding:16px;margin-bottom:14px}.fleet-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.vehicle{border:1px solid #d7e9e9;border-radius:14px;overflow:hidden;background:linear-gradient(#fff,#f0fbfa);box-shadow:0 3px 8px #0b4a5510}.vehicle img{width:100%;height:112px;object-fit:cover;display:block;background:#eaf2f2}.vehicle-info{padding:8px 10px 10px;text-align:center}.vehicle h3{font:800 15px Montserrat;margin:0 0 5px}.capacity{display:inline-flex;align-items:center;gap:6px;border-radius:20px;background:#d6f8f3;color:#075d5a;padding:5px 11px;font-size:11px;font-weight:900}
+.booking{background:linear-gradient(150deg,#063c48,#062a36);border:1px solid #1bc9bc;border-radius:19px;padding:19px;color:#fff;box-shadow:0 12px 28px #032b3740;position:sticky;top:12px}.booking h2{font:900 23px Montserrat;margin:0 0 5px}.booking .sub{color:#c9e8e8;font-size:12px;margin:0 0 15px}.booking-title{display:flex;align-items:center;gap:12px;margin-bottom:4px}.booking-title .bigicon{font-size:32px;color:#71f0e4}.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fields input,.fields select,.fields textarea{width:100%;min-width:0;border:1px solid #b9d9d9;border-radius:10px;background:#fff;color:#183845;padding:12px 11px;font:600 12px Manrope;outline:none}.fields input:focus,.fields select:focus,.fields textarea:focus{border-color:#00bbae;box-shadow:0 0 0 3px #00bbae22}.fields textarea{grid-column:1/-1;min-height:78px;resize:vertical}.fields .full{grid-column:1/-1}.send{width:100%;margin-top:11px;background:linear-gradient(90deg,#16d76e,#00a44e);color:white;border-radius:11px;padding:14px;font-size:14px}.booking-note{text-align:center;font-size:10px;color:#c2e3e3;margin:9px 0 0}
+.tours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.tour{border:1px solid #d8e9e9;border-radius:13px;overflow:hidden;background:#fff;box-shadow:0 4px 12px #093b4510}.tour img{width:100%;height:104px;object-fit:cover;display:block}.tour div{padding:9px}.tour h3{font:800 12px/1.35 Montserrat;margin:0 0 5px}.tour p{font-size:10px;color:#647580;margin:0;line-height:1.4}
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.benefit{background:#e8f8f7;border:1px solid #ccebe8;border-radius:12px;padding:12px 8px;text-align:center;font-size:12px;font-weight:800;color:#0c4b55}.benefit b{display:block;font-size:22px;margin-bottom:4px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}.about img{width:100%;height:210px;object-fit:cover;border-radius:14px}.about p{color:#536873;line-height:1.7;font-size:14px}
+.footer{margin-top:30px;background:#041f29;color:#d8eeee;padding:28px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}.footer strong{font:900 22px Montserrat}.footer strong span{color:var(--teal)}.footer p{margin:6px 0 0;font-size:12px;color:#b6d1d3}.float-wa{position:fixed;right:18px;bottom:18px;z-index:10;background:#0bbd63;color:white;border-radius:40px;padding:13px 18px;font-weight:900;box-shadow:0 8px 25px #002b3550}
+@media(max-width:950px){.head{align-items:flex-start}.contacts{gap:10px;flex-wrap:wrap;justify-content:flex-end}.main-grid{grid-template-columns:1fr}.booking{position:static;grid-row:1}.fleet-grid{grid-template-columns:repeat(3,1fr)}.hero{background-position:center}.hero-copy{max-width:470px}}
+@media(max-width:650px){.wrap{width:94%}.head{padding:13px 3%;display:block}.brand{justify-content:center}.brandmark{width:48px}.brandname{font-size:27px}.tagline{text-align:center;font-size:10px}.contacts{justify-content:center;margin-top:12px}.contact{font-size:13px}.circle{width:32px;height:32px;font-size:17px}.nav{justify-content:center;flex-wrap:wrap;padding:4px 2% 10px}.nav a{font-size:11px;padding:9px 10px}.hero,.hero-inner{min-height:420px}.hero{background-image:linear-gradient(90deg,rgba(2,35,47,.92),rgba(2,43,55,.58)),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80');background-position:center}.hero-inner{padding:35px 6%}.hero h1{font-size:37px}.hero p{font-size:15px}.trust div{font-size:10px;padding:0 5px}.trust b{font-size:19px}.main-grid{display:flex;flex-direction:column}.booking{order:-1;width:100%}.fields{gap:7px}.fields input,.fields select,.fields textarea{padding:11px 8px;font-size:11px}.fleet-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vehicle img{height:105px}.tours{grid-template-columns:repeat(2,minmax(0,1fr))}.tour img{height:105px}.panel{padding:12px}.section{padding-top:18px}.about{grid-template-columns:1fr}.about img{height:180px}.benefits{grid-template-columns:repeat(2,1fr)}.float-wa{right:12px;bottom:12px;padding:11px 15px;font-size:13px}}
 </style>
 </head>
 <body>
-
-<header>
-<div class="logo">🚖 EXCELLENT TAXI SERVICES</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#vehicles">Vehicles</a>
-<a href="#booking">Booking</a>
-<a href="#contact">Contact</a>
-</nav>
+<header class="topbar">
+ <div class="head wrap">
+  <a class="brand" href="#home" aria-label="CABONLINE.IN home">
+   <span class="brandmark"><svg viewBox="0 0 100 60" fill="none" aria-hidden="true"><path d="M8 42 Q25 8 55 12 Q76 13 91 34 Q67 23 48 25 Q27 26 8 42Z" stroke="#10d6c8" stroke-width="4" stroke-linecap="round"/><path d="M19 44 Q48 51 83 43" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+   <span><div class="brandname">CABONLINE<span>.IN</span></div><div class="tagline">Taxi • Outstation • Tour Packages</div></span>
+  </a>
+  <div class="contacts">
+   <div class="contact"><span class="circle">◴</span><span><small>24/7 Service</small>Call / WhatsApp</span></div>
+   <a class="contact" href="tel:7053304145"><span class="circle">☎</span><span><small>Call / WhatsApp</small>7053304145</span></a>
+   <a class="contact" href="tel:8802467515"><span class="circle wh">◉</span><span>8802467515</span></a>
+  </div>
+ </div>
+ <nav class="nav wrap">
+  <a class="active" href="#home">⌂ Home</a><a href="#about">About Us</a><a href="#fleet">♧ Our Fleet</a><a href="#tours">⌁ Tour Packages</a><a href="#booking">▦ Booking</a><a href="#contact">☎ Contact Us</a>
+ </nav>
 </header>
-
-<div class="hero" id="home">
-<h1>Your Journey, Our Responsibility</h1>
-<p>Premium Taxi Services | Outstation Trips | Airport Transfers<br>
-Comfortable, Safe & Reliable Travel Experience</p>
-<a href="#booking" class="btn">BOOK YOUR RIDE NOW</a>
-</div>
-
-<section id="about">
-<h2 class="heading">About Us</h2>
-<div class="about">
-<p>Welcome to <b>Excellent Taxi Services</b>.</p>
-<p>We provide reliable and comfortable taxi services for local travel, outstation journeys, airport transfers and family tours. Our aim is to make every journey safe, comfortable and memorable.</p>
-</div>
-</section>
-
-<section id="vehicles">
-<h2 class="heading">Our Fleet</h2>
-<div class="vehicles">
-<div class="vehicle">
-<div class="car">🚘</div>
-<h3>Sedan</h3>
-<p>Comfortable travel for small families.</p>
-</div>
-<div class="vehicle">
-<div class="car">🚙</div>
-<h3>SUV</h3>
-<p>Spacious and comfortable journeys.</p>
-</div>
-<div class="vehicle">
-<div class="car">🚐</div>
-<h3>Tempo Traveller</h3>
-<p>Perfect for group tours and trips.</p>
-</div>
-<div class="vehicle">
-<div class="car">🚍</div>
-<h3>Urbania</h3>
-<p>Premium group travel experience.</p>
-</div>
-</div>
-</section>
-
-<section class="booking" id="booking">
-<h2 class="heading">Book Your Taxi</h2>
-<form id="bookingForm">
-<label>First Name</label>
-<input id="first" required placeholder="Enter first name">
-
-<label>Last Name</label>
-<input id="last" required placeholder="Enter last name">
-
-<label>Pickup Location</label>
-<input id="pickup" required placeholder="Enter pickup location">
-
-<label>Drop Location</label>
-<input id="drop" required placeholder="Enter destination">
-
-<label>Journey Date</label>
-<input id="date" type="date" required>
-
-<label>Journey Time</label>
-<input id="time" type="time">
-
-<label>Select Vehicle</label>
-<select id="vehicle" required>
-<option value="">Select Vehicle</option>
-<option>Sedan</option>
-<option>SUV</option>
-<option>Tempo Traveller</option>
-<option>Urbania</option>
-</select>
-
-<label>Additional Description</label>
-<textarea id="description" rows="4" placeholder="Passengers, luggage or any special requirement"></textarea>
-
-<button class="btn" type="submit">BOOK ON WHATSAPP</button>
-</form>
-</section>
-
-<section id="contact">
-<h2 class="heading">Contact Us</h2>
-<div class="contact">
-<p><b>EXCELLENT TAXI SERVICES</b></p>
-<p>📞 7053304145</p>
-<p>📞 8802467515</p>
-<p>📍 Delhi NCR, India</p>
-<a class="btn" href="https://wa.me/917053304145">Contact on WhatsApp</a>
-</div>
-</section>
-
-<footer>
-<p>© 2026 Excellent Taxi Services. All Rights Reserved.</p>
-<p>Your Journey, Our Responsibility.</p>
-</footer>
-
-<a class="whatsapp" href="https://wa.me/917053304145">WhatsApp</a>
-
+<main id="home">
+ <section class="hero">
+  <div class="hero-inner wrap">
+   <div class="hero-copy">
+    <div class="eyebrow">Travel with comfort & confidence</div>
+    <h1>Your Journey,<br>Our <span>Responsibility</span></h1><div class="goldline"></div>
+    <p>Reliable Taxi Services for Local Travel, Outstation Trips, Airport Transfers and Family Tours.</p>
+    <div class="actions"><a class="btn primary" href="#booking">▦ Book Your Ride</a><a class="btn light" href="https://wa.me/917053304145?text=Hello%20CABONLINE.IN%2C%20I%20want%20to%20book%20a%20taxi.">◉ Chat on WhatsApp</a></div>
+    <div class="trust"><div><b>♢</b>Safe &<br>Reliable</div><div><b>♧</b>Clean &<br>Comfortable</div><div><b>♙</b>Professional<br>Drivers</div><div><b>◇</b>Transparent<br>Pricing</div></div>
+   </div>
+  </div>
+ </section>
+ <div class="wrap main-grid">
+  <div class="leftcol">
+   <section class="panel section" id="fleet">
+    <div class="section-title"><div class="title-line"><h2>Our Fleet</h2></div><p>Choose from our well-maintained and comfortable vehicles.</p></div>
+    <div class="fleet-grid">
+     <article class="vehicle"><img loading="lazy" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=650&q=80" alt="Sedan car"><div class="vehicle-info"><h3>Swift Dzire / Aura</h3><span class="capacity">♟ 4 Passengers</span></div></article>
+     <article class="vehicle"><img loading="lazy" src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=650&q=80" alt="SUV vehicle"><div class="vehicle-info"><h3>Ertiga</h3><span class="capacity">♟ 6–7 Passengers</span></div></article>
+     <article class="vehicle"><img loading="lazy" src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=650&q=80" alt="Premium SUV"><div class="vehicle-info"><h3>Innova Crysta</h3><span class="capacity">♟ 6–7 Passengers</span></div></article>
+     <article class="vehicle"><img loading="lazy" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=650&q=80" alt="Car"><div class="vehicle-info"><h3>Wagon R</h3><span class="capacity">♟ 4 Passengers</span></div></article>
+     <article class="vehicle"><img loading="lazy" src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=650&q=80" alt="Passenger van"><div class="vehicle-info"><h3>Tempo Traveller</h3><span class="capacity">♟ 9–17 Passengers</span></div></article>
+     <article class="vehicle"><img loading="lazy" src="https://images.unsplash.com/photo-1566933293069-b55c7f326dd4?auto=format&fit=crop&w=650&q=80" alt="Luxury van"><div class="vehicle-info"><h3>Force Urbania</h3><span class="capacity">♟ 9–17 Passengers</span></div></article>
+    </div>
+   </section>
+   <section class="panel section" id="tours">
+    <div class="section-title"><div class="title-line"><h2>Popular Tour Packages</h2></div><p>Explore India's top destinations with our comfortable and reliable taxi service.</p></div>
+    <div class="tours">
+     <article class="tour"><img loading="lazy" src="https://images.unsplash.com/photo-1605640840605-14ac1855827b?auto=format&fit=crop&w=650&q=80" alt="Haridwar and Rishikesh"><div><h3>Delhi – Haridwar – Rishikesh</h3><p>Spiritual & Nature Tour</p></div></article>
+     <article class="tour"><img loading="lazy" src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=650&q=80" alt="Nainital lake"><div><h3>Delhi – Nainital</h3><p>Lake, Hills & Scenic Beauty</p></div></article>
+     <article class="tour"><img loading="lazy" src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=650&q=80" alt="Taj Mahal Agra"><div><h3>Mathura – Vrindavan – Gokul – Govardhan – Agra</h3><p>Religious & Heritage Tour</p></div></article>
+     <article class="tour"><img loading="lazy" src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=650&q=80" alt="Mountain destination"><div><h3>Delhi – Dehradun – Mussoorie</h3><p>Hills & Family Holiday</p></div></article>
+    </div>
+   </section>
+   <section class="panel" id="about">
+    <div class="about"><div><div class="section-title" style="text-align:left"><h2>Why Choose CABONLINE.IN?</h2></div><p>We make every trip comfortable, convenient and dependable. Whether you need a local taxi, an outstation ride, an airport transfer or a family tour, our team is ready to help you plan your journey.</p></div><img loading="lazy" src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=900&q=80" alt="Scenic road through green hills"></div>
+    <div class="benefits"><div class="benefit"><b>◷</b>24/7 Booking Support</div><div class="benefit"><b>♧</b>Comfortable Vehicles</div><div class="benefit"><b>♙</b>Professional Drivers</div><div class="benefit"><b>₹</b>Fair Pricing</div></div>
+   </section>
+  </div>
+  <aside class="booking" id="booking">
+   <div class="booking-title"><span class="bigicon">🚕</span><div><h2>Book Your Taxi Now</h2><p class="sub">Get instant booking confirmation on WhatsApp</p></div></div>
+   <form id="bookingForm">
+    <div class="fields">
+     <input name="customer" placeholder="Your Name *" required>
+     <input name="mobile" type="tel" placeholder="Mobile Number *" required>
+     <input name="pickup" placeholder="Pickup Location *" required>
+     <input name="drop" placeholder="Drop Location *" required>
+     <input name="date" type="date" aria-label="Journey Date" required>
+     <select name="vehicle" required><option value="">Select Vehicle *</option><option>Swift Dzire / Aura</option><option>Ertiga</option><option>Innova Crysta</option><option>Wagon R</option><option>Tempo Traveller</option><option>Force Urbania</option></select>
+     <textarea name="details" placeholder="Trip Details / Special Request (Optional)"></textarea>
+    </div>
+    <button class="btn send" type="submit">◉ Send Booking on WhatsApp</button>
+    <p class="booking-note">Your booking details will open in WhatsApp for confirmation.</p>
+   </form>
+  </aside>
+ </div>
+</main>
+<footer class="footer" id="contact"><div class="wrap footer-inner"><div><strong>CABONLINE<span>.IN</span></strong><p>Taxi • Outstation • Tour Packages</p></div><div><b>Call us</b><p><a href="tel:7053304145">7053304145</a> &nbsp; | &nbsp; <a href="tel:8802467515">8802467515</a></p></div><div><b>Book your ride</b><p><a href="https://wa.me/917053304145">Chat with us on WhatsApp</a></p></div></div></footer>
+<a class="float-wa" href="https://wa.me/917053304145?text=Hello%20CABONLINE.IN%2C%20I%20want%20to%20book%20a%20taxi.">◉ WhatsApp</a>
 <script>
-document.getElementById("bookingForm").addEventListener("submit",function(e){
-e.preventDefault();
-let msg="NEW TAXI BOOKING - EXCELLENT TAXI SERVICES\n\n"+
-"Name: "+document.getElementById("first").value+" "+document.getElementById("last").value+
-"\nPickup: "+document.getElementById("pickup").value+
-"\nDrop: "+document.getElementById("drop").value+
-"\nDate: "+document.getElementById("date").value+
-"\nTime: "+document.getElementById("time").value+
-"\nVehicle: "+document.getElementById("vehicle").value+
-"\nDetails: "+document.getElementById("description").value;
-window.open("https://wa.me/917053304145?text="+encodeURIComponent(msg),"_blank");
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();const d=new FormData(this);
+ const msg=`CABONLINE.IN Taxi Booking%0AName: ${encodeURIComponent(d.get('customer'))}%0AMobile: ${encodeURIComponent(d.get('mobile'))}%0APickup: ${encodeURIComponent(d.get('pickup'))}%0ADrop: ${encodeURIComponent(d.get('drop'))}%0AJourney Date: ${encodeURIComponent(d.get('date'))}%0AVehicle: ${encodeURIComponent(d.get('vehicle'))}%0ADetails: ${encodeURIComponent(d.get('details')||'Not specified')}`;
+ window.open('https://wa.me/917053304145?text='+msg,'_blank');
 });
 </script>
-
-</body>
-</html>
+</body></html>
