@@ -162,6 +162,53 @@ function closeTour(){const modal=document.getElementById("tourModal");modal.clas
 document.querySelector(".close").addEventListener("click",closeTour);document.getElementById("tourModal").addEventListener("click",e=>{if(e.target.id==="tourModal")closeTour()});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeTour()});document.getElementById("modalBook").addEventListener("click",closeTour);
 document.getElementById("bookingForm").addEventListener("submit",function(e){e.preventDefault();const f=new FormData(this);const msg=`CABONLINE.IN – NEW BOOKING REQUEST\nName: ${f.get("first")} ${f.get("last")||""}\nPickup Address: ${f.get("address")}\nCustomer Phone: ${f.get("phone")}\nTravel Date: ${f.get("date")}\nVehicle: ${f.get("vehicle")||"Not selected"}\nTrip Details: ${f.get("details")||"Not provided"}`;window.open("https://wa.me/918802467515?text="+encodeURIComponent(msg),"_blank","noopener")});
 document.querySelectorAll("img").forEach(img=>img.addEventListener("error",function(){if(this.dataset.fallback)return;this.dataset.fallback="1";const label=(this.alt||"cabonline.in").replace(/[<>&"]/g,"").slice(0,45);const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300"><rect width="100%" height="100%" fill="#e5f3f3"/><path d="M0 230L130 130l90 60 110-110 130 135 70-55 70 70v70H0z" fill="#b9d8d8"/><text x="300" y="275" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#07545b">${label}</text></svg>`;this.src="data:image/svg+xml;charset=UTF-8,"+encodeURIComponent(svg)}));
+
+<script>
+/* CABONLINE.IN — verified photo replacements only */
+(function () {
+  const photo = "https://commons.wikimedia.org/wiki/Special:FilePath/";
+
+  const fleetPhotos = {
+    "Maruti Dzire": photo + "Maruti_Suzuki_Dzire_VXi_VVT_(front).JPG?width=900",
+    "Kia Carens": photo + "2022_Kia_Carens_1.4_Luxury_Plus_(India)_front_view_02.jpg?width=900",
+    "Innova Crysta": photo + "Toyota_Innova_Crysta_2.4_Z_front_right.jpg?width=900"
+  };
+
+  const tourPhotos = {
+    "Mussoorie": photo + "Mussoorie_Snow_Over_Dehradun_(14831297545).jpg?width=900",
+    "Haridwar – Rishikesh": photo + "Ganga_aarti_haridwar_01.jpg?width=900",
+    "Jim Corbett": photo + "Bengal-Tiger_Corbett_Uttarakhand_Dec-2013.jpg?width=900",
+    "Ranikhet – Kainchi Dham": photo + "Early_morning_Glimpse_of_Kainchi_Dham_Nainital_2023.jpg?width=900",
+    "Bhimtal": photo + "Bhimtal_Lake.jpg?width=900",
+    "Nainital": photo + "Nainital_metro.jpg?width=900",
+    "Shimla": photo + "Landscape_of_Shimla_,_Himachal_Pradesh.jpg?width=900",
+    "Manali": photo + "Manali_City.jpg?width=900"
+  };
+
+  document.querySelectorAll(".vehicle").forEach(card => {
+    const name = card.querySelector("h3")?.textContent.trim();
+    if (fleetPhotos[name]) {
+      card.querySelector("img").src = fleetPhotos[name];
+    }
+  });
+
+  document.querySelectorAll(".tour-card").forEach(card => {
+    const name = card.dataset.tour;
+    if (tourPhotos[name]) {
+      card.querySelector("img").src = tourPhotos[name];
+    }
+  });
+
+  document.querySelectorAll(".dham-card").forEach(card => {
+    const name = card.dataset.tour;
+    if (name === "Kaila Devi Temple") {
+      card.querySelector("img").src =
+        photo + "Kaila_Devi_Temple.jpg?width=900";
+    }
+  });
+})();
+</script>
+
 </script>
 </body>
 </html>
