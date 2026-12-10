@@ -1,1 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#007b78">
+<title>CABONLINE.IN | Delhi NCR Cab Booking</title>
+<meta name="description" content="Book Delhi NCR cabs, outstation taxi, hill station tours and pilgrimage trips with CABONLINE.IN.">
+<meta name="keywords" content="Delhi NCR taxi, Gurgaon cab, Delhi outstation taxi, Mathura Vrindavan tour, Nainital taxi, pilgrimage cab">
+<link rel="canonical" href="https://cabonline.in/">
+<style>
+:root{--teal:#00877e;--dark:#004e59;--navy:#10283d;--pale:#eaf8f7;--line:#c6dedd;--green:#079b35}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4fbfb;color:var(--navy);font-family:Arial,Helvetica,sans-serif}a{text-decoration:none;color:inherit}button,input,textarea,select{font:inherit}
+.top{background:linear-gradient(100deg,#087b7a,#004957);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 3px 12px #00343b35}.nav{max-width:1400px;margin:auto;min-height:66px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;gap:12px}.logo{background:#fff;color:#10283d;border-radius:0 0 38px 0;padding:7px 24px 7px 10px;display:flex;align-items:center;gap:10px;font-size:clamp(20px,2.4vw,32px);font-weight:900;letter-spacing:-1px}.logo-car{font-size:42px}.navlinks{display:flex;align-items:center;gap:clamp(12px,2vw,30px);font-weight:700}.navlinks a{padding:10px 0}.navlinks a:hover{color:#bff8ed}.booktop{background:#fff;color:#10283d;border-radius:12px;padding:11px 20px}.menu{display:none;background:none;color:#fff;border:1px solid #ffffff80;border-radius:8px;padding:8px 12px;font-size:22px}
+.hero{min-height:340px;background:linear-gradient(90deg,#eafaffef 0%,#eafaffc7 37%,#eafaff08 74%),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85') center/cover}.hero-inner{max-width:1400px;margin:auto;min-height:340px;padding:42px 3.5%;display:flex;align-items:center}.hero-copy{max-width:510px}.hero h1{font-size:clamp(38px,5vw,62px);line-height:.99;margin:0;color:#10283d;letter-spacing:-2px}.hero h1 em{color:#008b88}.hero p{font-size:16px;line-height:1.5;color:#294d5b}.trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:22px}.trust div{text-align:center;font-weight:700;font-size:13px}.trust b{display:block;font-size:23px;color:#00877e}
+.wrap{max-width:1400px;width:97%;margin:auto}.section{padding:14px 0}.section-title{text-align:center;font-size:26px;font-weight:900;margin:0 0 12px}.fleet{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}.fleet-card{background:#fff;border:1px solid var(--line);border-radius:12px;text-align:center;padding:7px 5px;cursor:pointer;min-width:0;transition:.18s}.fleet-card:hover,.tile:hover{transform:translateY(-3px);box-shadow:0 7px 18px #003b431c}.fleet-card img{width:100%;height:70px;object-fit:contain}.fleet-card strong{display:block;font-size:13px;line-height:1.12;min-height:31px}.fleet-card .rate{display:inline-block;background:#0b9a8c;color:#fff;border-radius:20px;padding:5px 10px;font-weight:800;font-size:13px;margin-top:5px}.fleet-card small{display:block;font-size:10px;margin-top:3px}
+.main-grid{display:grid;grid-template-columns:1.62fr 1fr;gap:12px;margin-top:12px}.panel{border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,#f0fbfa,#e5f6f8);padding:12px}.panel-title{font-size:22px;font-weight:900;margin:0 0 10px;display:flex;align-items:center;gap:9px}.pin{color:#00877e;font-size:25px}.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}.tile{padding:0;border:1px solid #c4dddd;border-radius:10px;overflow:hidden;background:#fff;text-align:center;cursor:pointer;min-width:0;transition:.18s;color:var(--navy)}.tile img{display:block;width:100%;height:76px;object-fit:cover}.tile strong{display:flex;min-height:39px;padding:5px 3px;align-items:center;justify-content:center;font-size:13px;line-height:1.08}.dham-panel .panel-title{background:linear-gradient(90deg,#008c80,#005b62);color:#fff;border-radius:22px;padding:5px 13px;width:max-content;max-width:100%}.dham-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.dham-tiles .tile img{height:86px}.dham-tiles .tile strong{min-height:37px}.dham-tiles .vaishno{grid-column:3;grid-row:2}
+.lower{display:grid;grid-template-columns:1.55fr 1fr;gap:12px;margin-top:12px}.rates-book{display:grid;grid-template-columns:1.15fr 1fr;gap:12px}.rate-table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden}.rate-table td{border:1px solid #c4d4d6;padding:6px 9px;font-weight:700;font-size:14px}.rate-table td:last-child{text-align:right;font-weight:900}.checks{background:#f5fbfb;border:1px solid var(--line);border-radius:12px;padding:10px;font-size:13px;line-height:1.45}.checks div:before{content:"✓";display:inline-grid;place-items:center;background:#079b35;color:white;border-radius:50%;width:16px;height:16px;margin-right:7px;font-weight:900}
+.booking{background:linear-gradient(135deg,#effbfa,#e7f6f7)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.field{width:100%;min-width:0;border:1px solid #bfd2d4;border-radius:8px;background:#fff;padding:10px 11px;font-size:13px;color:#10283d}.field.full{grid-column:1/-1}textarea.field{height:75px;resize:vertical}.submit{width:80%;margin:10px 10% 0;border:0;border-radius:28px;background:linear-gradient(90deg,#0aa58f,#005b65);color:#fff;font-weight:800;padding:13px;cursor:pointer}
+.about-reviews{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin-top:12px}.about,.reviews{background:#fff;border:1px solid var(--line);border-radius:13px;padding:12px}.about-content{display:flex;gap:10px}.about-content img{width:112px;height:94px;object-fit:cover;border-radius:9px}.about-content p{font-size:11px;line-height:1.35;margin:0}.score{font-size:28px;font-weight:900}.stars{color:#f5ad00;font-size:20px}.reviews p{font-size:11px;margin:4px 0}
+.contact{margin:14px auto 0;background:linear-gradient(90deg,#006d70,#003f50);border-radius:30px;padding:12px 20px;color:white;display:flex;align-items:center;justify-content:space-around;gap:10px;flex-wrap:wrap}.contact-item{display:flex;align-items:center;gap:9px;font-weight:800}.contact-item small{display:block;font-size:11px;font-weight:500}.wa{background:#fff;color:#009a62;border-radius:50%;width:37px;height:37px;display:grid;place-items:center;font-size:22px}.wa-btn{background:#fff;color:#10283d;border-radius:25px;padding:10px 18px;font-weight:800}footer{text-align:center;padding:15px 0 25px;font-weight:700}
+.modal{display:none;position:fixed;inset:0;background:#001a22c9;z-index:100;align-items:center;justify-content:center;padding:15px}.modal.show{display:flex}.dialog{width:min(760px,100%);max-height:92vh;overflow:auto;background:#fff;border-radius:18px;position:relative;box-shadow:0 18px 60px #0005}.dialog>img{width:100%;height:230px;object-fit:cover;display:block}.dialog-body{padding:20px}.dialog h2{margin:0 0 8px;font-size:27px}.dialog p{line-height:1.6;color:#47616e}.dialog ul{line-height:1.8;color:#294b58;padding-left:22px}.close{position:absolute;right:12px;top:12px;background:#fff;border:0;border-radius:50%;font-size:24px;width:38px;height:38px;cursor:pointer}.dialog .submit{display:inline-block;width:auto;margin:8px 0;padding:12px 22px}
+@media(max-width:1000px){.fleet{grid-template-columns:repeat(5,1fr)}.main-grid,.lower{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:650px){.nav{min-height:60px}.logo{font-size:20px;padding:5px 12px 5px 7px}.logo-car{font-size:29px}.menu{display:block}.navlinks{display:none;position:absolute;top:60px;left:0;right:0;background:#004b57;padding:12px 18px;flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{padding:12px;border-bottom:1px solid #ffffff20}.hero,.hero-inner{min-height:350px}.hero-inner{padding:30px 5%}.hero h1{font-size:42px}.trust{gap:13px}.trust div{font-size:10px}.fleet{grid-template-columns:repeat(2,1fr);gap:7px}.fleet-card{padding:8px}.fleet-card img{height:88px}.fleet-card strong{font-size:14px}.tiles{grid-template-columns:repeat(3,1fr)}.tile img{height:83px}.dham-tiles{grid-template-columns:repeat(3,1fr)}.dham-tiles .tile img{height:80px}.rates-book{grid-template-columns:1fr}.about-reviews{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.contact{border-radius:16px;justify-content:flex-start}.contact-item{width:calc(50% - 8px)}.wa-btn{width:100%;text-align:center}.panel-title{font-size:19px}.dialog>img{height:180px}.dialog-body{padding:15px}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="nav">
+  <a class="logo" href="#home"><span class="logo-car">🚘</span><span>cabonline.in</span></a>
+  <button class="menu" id="menu" aria-label="Menu">☰</button>
+  <nav class="navlinks" id="navlinks"><a href="#home">⌂ Home</a><a href="#fleet">Fleet</a><a href="#tours">Tours⌄</a><a href="#dham">Dham</a><a href="#about">About Us</a><a class="booktop" href="#booking">Book Now</a></nav>
+ </div>
+</header>
+<section class="hero" id="home"><div class="hero-inner"><div class="hero-copy">
+ <h1>Delhi NCR’s Best<br>Cab Solution<br><em>at Your Doorstep</em></h1>
+ <div class="trust"><div><b>🚘</b>Clean &<br>Well Maintained</div><div><b>♙</b>Experienced<br>Drivers</div><div><b>✓</b>Safe &<br>Reliable</div><div><b>₹</b>All Inclusive<br>Rates*</div></div>
+</div></div></section>
 
+<main class="wrap">
+<section class="section" id="fleet">
+ <h2 class="section-title">Our Fleet – Travel in Comfort & Style</h2>
+ <div class="fleet">
+  <button class="fleet-card" data-fleet="Maruti Dzire"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=500&q=80" alt="Maruti Dzire"><strong>Maruti<br>Dzire</strong><span class="rate">₹15 / Km</span><small>(All Inclusive*)</small></button>
+  <button class="fleet-card" data-fleet="Hyundai Aura"><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=500&q=80" alt="Hyundai Aura"><strong>Hyundai<br>Aura</strong><span class="rate">₹15 / Km</span><small>(All Inclusive*)</small></button>
+  <button class="fleet-card" data-fleet="Maruti Ertiga"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=500&q=80" alt="Maruti Ertiga"><strong>Maruti<br>Ertiga</strong><span class="rate">₹18 / Km</span><small>(All Inclusive*)</small></button>
+  <button class="fleet-card" data-fleet="Kia Carens"><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=500&q=80" alt="Kia Carens"><strong>Kia<br>Carens</strong><span class="rate">₹20 / Km</span><small>(All Inclusive*)</small></button>
+  <button class="fleet-card" data-fleet="Innova Crysta"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=500&q=80" alt="Innova Crysta"><strong>Innova<br>Crysta</strong><span class="rate">₹25 / Km</span><small>(All Inclusive*)</small></button>
+  <button class="fleet-card" data-fleet="Innova Hycross"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=500&q=80" alt="Innova Hycross"><strong>Innova<br>Hycross</strong></button>
+  <button class="fleet-card" data-fleet="Hatchback"><img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=500&q=80" alt="Hatchback car"><strong>Hatchback<br><small>(Swift/Similar)</small></strong></button>
+  <button class="fleet-card" data-fleet="Urbania 17 Seater"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=500&q=80" alt="17 seater van"><strong>Urbania<br>(17 Seater)</strong></button>
+  <button class="fleet-card" data-fleet="Tempo Traveller"><img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=500&q=80" alt="Tempo Traveller"><strong>Tempo Traveller<br>(12/17/26 Seater)</strong></button>
+  <button class="fleet-card" data-fleet="Bus"><img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=500&q=80" alt="Tour bus"><strong>Bus<br>(28/35/45 Seater)</strong></button>
+ </div>
+</section>
+
+<div class="main-grid">
+ <section class="panel" id="tours"><h2 class="panel-title"><span class="pin">📍</span> Popular Tour Packages</h2>
+  <div class="tiles">
+   <button class="tile" data-place="Delhi Darshan"><img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=500&q=80" alt="Delhi"><strong>Delhi<br>Darshan</strong></button>
+   <button class="tile" data-place="Mathura Vrindavan"><img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=500&q=80" alt="Mathura Vrindavan"><strong>Mathura<br>Vrindavan</strong></button>
+   <button class="tile" data-place="Agra Taj Mahal"><img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=500&q=80" alt="Taj Mahal"><strong>Agra<br>(Taj Mahal)</strong></button>
+   <button class="tile" data-place="Jaipur Rajasthan"><img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=500&q=80" alt="Jaipur"><strong>Jaipur<br>(Rajasthan)</strong></button>
+   <button class="tile" data-place="Chandigarh Punjab"><img src="https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=500&q=80" alt="Chandigarh"><strong>Chandigarh<br>& Punjab</strong></button>
+   <button class="tile" data-place="Himachal Pradesh"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=500&q=80" alt="Himachal"><strong>Himachal<br>Pradesh</strong></button>
+   <button class="tile" data-place="Shimla Manali"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=500&q=80" alt="Shimla Manali"><strong>Shimla<br>Manali</strong></button>
+   <button class="tile" data-place="Mussoorie Dehradun"><img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=500&q=80" alt="Mussoorie"><strong>Mussoorie<br>Dehradun</strong></button>
+   <button class="tile" data-place="Haridwar Rishikesh"><img src="https://images.unsplash.com/photo-1609947017136-9daf32a5eb16?auto=format&fit=crop&w=500&q=80" alt="Haridwar Rishikesh"><strong>Haridwar<br>Rishikesh</strong></button>
+   <button class="tile" data-place="Jim Corbett"><img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=500&q=80" alt="Jim Corbett"><strong>Jim Corbett<br>(National Park)</strong></button>
+   <button class="tile" data-place="Ranikhet Kainchi Dham"><img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=500&q=80" alt="Ranikhet Kainchi Dham"><strong>Ranikhet<br>Kainchi Dham</strong></button>
+   <button class="tile" data-place="Bhimtal Nainital"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=500&q=80" alt="Bhimtal Nainital"><strong>Bhimtal<br>Nainital</strong></button>
+  </div>
+ </section>
+ <section class="panel dham-panel" id="dham"><h2 class="panel-title">♜ Dham / Pilgrimage Tours</h2>
+  <div class="dham-tiles">
+   <button class="tile" data-place="Khatu Shyam Ji"><img src="https://images.unsplash.com/photo-1606293926075-69a00db9248b?auto=format&fit=crop&w=500&q=80" alt="Khatu Shyam"><strong>Khatu Shyam<br>Ji</strong></button>
+   <button class="tile" data-place="Salasar Balaji"><img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=500&q=80" alt="Salasar Balaji"><strong>Salasar<br>Balaji</strong></button>
+   <button class="tile" data-place="Mehandipur Balaji"><img src="https://images.unsplash.com/photo-1605640840605-14ac1855827b?auto=format&fit=crop&w=500&q=80" alt="Mehandipur Balaji"><strong>Mehandipur<br>Balaji</strong></button>
+   <button class="tile" data-place="Kaila Devi Temple"><img src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=500&q=80" alt="Kaila Devi"><strong>Kaila Devi<br>Temple</strong></button>
+   <button class="tile" data-place="Ajmer Sharif"><img src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=500&q=80" alt="Ajmer Sharif"><strong>Ajmer<br>Shareef</strong></button>
+   <button class="tile" data-place="Mata Purnagiri"><img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=500&q=80" alt="Mata Purnagiri"><strong>Mata<br>Purnagiri</strong></button>
+   <button class="tile vaishno" data-place="Vaishno Devi Yatra"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=500&q=80" alt="Vaishno Devi"><strong>Vaishno Devi<br>Yatra</strong></button>
+  </div>
+ </section>
+</div>
+
+<div class="lower">
+ <section class="panel">
+  <div class="rates-book">
+   <div><h2 class="panel-title">🏷 Our Transparent Rates</h2><table class="rate-table">
+    <tr><td>Maruti Dzire / Hyundai Aura</td><td>₹15 / Km</td></tr>
+    <tr><td>Maruti Ertiga</td><td>₹18 / Km</td></tr>
+    <tr><td>Kia Carens</td><td>₹20 / Km</td></tr>
+    <tr><td>Innova Crysta</td><td>₹25 / Km</td></tr>
+    <tr><td>Tempo Traveller</td><td>₹35 / Km</td></tr>
+   </table></div>
+   <div class="checks"><div>All Inclusive – Toll, State Tax, Driver Allowance (DA)</div><div>Minimum 250 Km Running (Average Per Day)</div><div>Parking Charges Extra</div><div>Clean & Comfortable Vehicles</div><div>Experienced & Verified Drivers</div></div>
+  </div>
+ </section>
+ <section class="panel booking" id="booking"><h2 class="panel-title">▦ Book Your Cab Now</h2>
+  <form id="bookingForm"><div class="formgrid">
+   <input class="field" name="first" placeholder="First Name *" required>
+   <input class="field" name="last" placeholder="Last Name">
+   <input class="field full" name="pickup" placeholder="Address / Pickup Location *" required>
+   <input class="field" name="phone" type="tel" placeholder="Phone Number *" required>
+   <input class="field" name="date" type="date" required>
+   <textarea class="field full" name="details" placeholder="Trip Details / Description"></textarea>
+  </div><button class="submit" type="submit">➤ Submit Booking Request</button></form>
+ </section>
+</div>
+
+<div class="about-reviews" id="about">
+ <section class="about"><h2 class="panel-title">♟ About Us</h2><div class="about-content"><img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=400&q=80" alt="Taxi service"><p>We are a trusted travel & cab service provider, working in this field since 2007. With 18+ years of rich experience, we have built a strong reputation for safe, reliable and comfortable travel. Our well-maintained fleet and professional drivers ensure a hassle-free journey every time. Your trust and satisfaction are our biggest achievement.</p></div></section>
+ <section class="reviews"><h2 class="panel-title">☆ Our Customer Reviews</h2><div class="score">4.8 / 5</div><div class="stars">★★★★★</div><p>(2,500+ Happy Customers)</p><p>Google 4.8 ★ · Justdial 4.7 · Facebook 4.6</p></section>
+</div>
+
+<div class="contact">
+ <div class="contact-item"><span class="wa">◉</span><div><small>Gurgaon</small>8802467515</div></div>
+ <div class="contact-item"><span class="wa">◉</span><div><small>East Delhi / Noida</small>8743068246</div></div>
+ <div class="contact-item"><span class="wa">◉</span><div><small>South / North Delhi</small>9650277624</div></div>
+ <a class="wa-btn" href="https://wa.me/918802467515?text=Hello%20Excellent%20Taxi%20Services%2C%20I%20want%20to%20book%20a%20cab." target="_blank" rel="noopener">🟢 Chat on WhatsApp</a>
+</div>
+<footer>Powered by <b>Excellent Taxi Services</b></footer>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+ <div class="dialog"><button class="close" id="close" aria-label="Close">×</button><img id="detailImage" alt=""><div class="dialog-body"><h2 i
