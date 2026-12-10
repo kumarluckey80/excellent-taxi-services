@@ -1,239 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Excellent Taxi Services - Delhi NCR cab booking, outstation taxi, tour packages and dham yatra services.">
+<meta name="theme-color" content="#006b70">
+<title>CabOnline.in | Excellent Taxi Services</title>
+<style>
+:root{--teal:#00777b;--deep:#004e56;--navy:#10283e;--aqua:#e8f8f8;--line:#c8e0e2;--gold:#e5b51d;--ink:#13283b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#eaf7f8;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}
+.topbar{height:66px;background:linear-gradient(90deg,#fff 0 39%,#087a80 39%,#004c55 100%);display:flex;align-items:center;justify-content:space-between;padding:5px 3.5%;gap:18px;box-shadow:0 2px 8px #063b4240;position:relative;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;font-size:clamp(19px,2.4vw,32px);font-weight:900;color:#101d2a;white-space:nowrap}.brand-mark{font-size:42px;color:#078b8c;line-height:1}.brand small{font-size:10px;display:block;color:#00777b;letter-spacing:2px}
+.nav{display:flex;align-items:center;gap:clamp(14px,3vw,42px);color:white;font-weight:700}.nav a:hover{color:#b9ffff}.booktop{background:white;color:#10283e;border-radius:12px;padding:10px 20px;font-weight:800}
+.hero{min-height:300px;position:relative;display:flex;align-items:center;padding:35px 4%;background:linear-gradient(90deg,#e9faffed 0%,#e6f7f7c9 38%,#eafaff22 68%),url('https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-copy{max-width:490px;position:relative;z-index:1}.hero h1{font-size:clamp(32px,4vw,54px);line-height:1.02;margin:0 0 5px;font-weight:900;color:#10263c}.hero h1 span{display:block;color:#07858a;font-style:italic}.hero-points{display:flex;gap:25px;margin-top:30px;flex-wrap:wrap}.point{text-align:center;font-size:12px;font-weight:700;max-width:90px}.point b{display:grid;place-items:center;margin:0 auto 5px;background:#087d7e;color:white;width:40px;height:40px;border-radius:50%;font-size:19px}
+.hero-car{position:absolute;right:6%;bottom:10px;width:min(47%,570px);height:190px;object-fit:contain;filter:drop-shadow(0 12px 8px #0005)}
+.section{margin:12px auto;max-width:1400px;padding:0 12px}.panel{background:#ffffffeb;border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 7px #0a596015;padding:12px}
+.section-title{text-align:center;font-size:clamp(20px,2.1vw,27px);font-weight:900;margin:0 0 10px}
+.fleet-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px}.fleet-card,.place-card{border:1px solid #c8dfe1;border-radius:11px;background:linear-gradient(#fff,#effafa);overflow:hidden;text-align:center;cursor:pointer;transition:.2s;min-width:0;padding:4px}.fleet-card:hover,.place-card:hover{transform:translateY(-3px);box-shadow:0 5px 14px #075d6340;border-color:#07888b}.fleet-card img{width:100%;height:67px;object-fit:contain;background:#f5fafa;border-radius:7px}.fleet-card strong{display:block;font-size:clamp(10px,1.1vw,14px);line-height:1.15;min-height:31px;padding:3px 1px}.rate{display:inline-block;background:#008e83;color:white;border-radius:20px;padding:4px 11px;font-weight:900;font-size:12px;margin:2px}.subrate{font-size:10px;color:#08777b}
+.two-col{display:grid;grid-template-columns:1.65fr 1fr;gap:10px}.place-heading{font-size:clamp(19px,2vw,25px);font-weight:900;margin:0 0 10px;display:flex;align-items:center;gap:9px}.place-heading span{color:#07878a}
+.place-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}.dham-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.place-card img{width:100%;height:72px;object-fit:cover;border-radius:7px}.place-card strong{display:block;font-size:clamp(10px,1vw,13px);line-height:1.1;padding:4px 1px;min-height:32px}
+.info-book{display:grid;grid-template-columns:1.55fr 1fr;gap:10px}
+.rates-about{display:grid;grid-template-columns:1.1fr 1fr;gap:10px}.rate-table{width:100%;border-collapse:collapse;font-size:14px}.rate-table td{border:1px solid #b9ced0;padding:5px 9px;font-weight:700}.rate-table td:last-child{text-align:right;white-space:nowrap}
+.includes{background:#f6fbfb;border:1px solid #d3e5e6;border-radius:10px;padding:9px;font-size:12px;line-height:1.5}.includes div:before{content:"✓";display:inline-grid;place-items:center;background:#159c39;color:white;border-radius:50%;width:16px;height:16px;margin-right:6px;font-weight:900}
+.booking h2,.about h2,.reviews h2{font-size:20px;margin:0 0 10px}.booking form{display:grid;grid-template-columns:1fr 1fr;gap:7px}.booking input,.booking textarea,.booking select{width:100%;padding:10px;border:1px solid #c6d7dc;border-radius:8px;background:#fff;font-size:12px;min-width:0}.booking .wide{grid-column:1/-1}.booking textarea{min-height:62px;resize:vertical}.submit{grid-column:1/-1;background:linear-gradient(90deg,#00a68d,#005b63);color:white;border:0;border-radius:28px;padding:12px;font-weight:900;cursor:pointer}.submit:hover{filter:brightness(1.08)}
+.about-review{display:grid;grid-template-columns:1.7fr 1fr;gap:10px;margin-top:10px}.about-content{display:flex;gap:10px;font-size:11px;line-height:1.4}.about-content img{width:105px;min-width:105px;height:100px;object-fit:cover;border-radius:9px}.reviews{text-align:center}.reviews .score{font-size:27px;font-weight:900}.stars{color:#f0b400;font-size:21px}.review-sites{font-size:11px;line-height:1.7}
+.contactbar{max-width:1400px;margin:12px auto 0;border-radius:40px;background:linear-gradient(90deg,#00636b,#00434d);color:white;padding:12px 4%;display:flex;align-items:center;justify-content:space-around;gap:12px;flex-wrap:wrap;font-weight:800}.contact{display:flex;align-items:center;gap:10px}.wa{width:39px;height:39px;border-radius:50%;display:grid;place-items:center;background:#16c76a;color:white;font-size:23px}.contact small{display:block;font-size:12px;font-weight:600}.contact strong{font-size:20px}.chatbtn{background:#fff;color:#07565b;border-radius:30px;padding:10px 20px;font-weight:900}
+footer{text-align:center;padding:15px 8px 22px;font-weight:700;background:linear-gradient(#eaf7f8,#d9f0f1)}
+/* detail popup */
+.modal{position:fixed;inset:0;background:#071b2bd9;display:none;align-items:center;justify-content:center;padding:16px;z-index:20}.modal.show{display:flex}.modal-box{background:white;border-radius:17px;max-width:620px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 20px 60px #0006;position:relative}.modal-box img{width:100%;height:230px;object-fit:cover;border-radius:17px 17px 0 0}.modal-body{padding:18px}.modal-body h2{margin:0 0 8px}.modal-body p{line-height:1.55}.modal-body ul{padding-left:20px;line-height:1.6}.close{position:absolute;right:12px;top:12px;border:0;border-radius:50%;width:36px;height:36px;background:#fff;color:#123;font-size:23px;cursor:pointer;box-shadow:0 2px 8px #0004}.modal-actions{display:flex;gap:8px;flex-wrap:wrap}.modal-actions a{background:#007b75;color:#fff;padding:10px 16px;border-radius:25px;font-weight:800}
+@media(max-width:900px){.fleet-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.two-col{grid-template-columns:1fr}.info-book{grid-template-columns:1fr}.hero-car{width:48%;right:1%;height:155px}.hero{min-height:270px}.nav{gap:12px}}
+@media(max-width:600px){.topbar{height:auto;min-height:58px;padding:7px 10px;flex-wrap:wrap;background:linear-gradient(90deg,#fff 0 48%,#087a80 48%)}.brand{font-size:18px}.brand-mark{font-size:30px}.nav{width:100%;justify-content:space-around;font-size:12px;gap:5px;padding:5px 0}.booktop{padding:7px 10px;font-size:12px}.hero{min-height:255px;padding:25px 15px;background-position:58% center}.hero-copy{max-width:66%}.hero h1{font-size:29px}.hero-car{width:54%;height:115px;right:-2%;bottom:8px}.hero-points{gap:8px;margin-top:18px}.point{font-size:9px;max-width:67px}.point b{width:30px;height:30px;font-size:15px}.fleet-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.fleet-card{padding:3px}.fleet-card img{height:48px}.fleet-card strong{font-size:10px;min-height:29px}.rate{font-size:10px;padding:3px 6px}.subrate{font-size:8px}.place-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.dham-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.place-card img{height:67px}.place-card strong{font-size:11px}.rates-about{grid-template-columns:1fr}.about-review{grid-template-columns:1fr}.booking form{grid-template-columns:1fr 1fr}.contactbar{border-radius:18px;margin:10px 8px 0;padding:12px}.contact strong{font-size:16px}.contact small{font-size:10px}.chatbtn{font-size:12px}.section{padding:0 8px;margin:8px auto}.panel{padding:9px}.modal-box img{height:175px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">🚘</span><span>cabonline.in<small>EXCELLENT TAXI SERVICES</small></span></a>
+  <nav class="nav"><a href="#home">⌂ Home</a><a href="#fleet">Fleet</a><a href="#tours">Tours⌄</a><a href="#dham">Dham</a><a href="#about">About Us</a><a class="booktop" href="#booking">Book Now</a></nav>
+</header>
 
-  <style>
-    body {
-      background: linear-gradient(180deg, #e8f5f8 0%, #f5fafb 45%, #e6f3f6 100%);
-      color: #0f172a;
-      overflow-x: hidden;
-    }
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <h1>Delhi NCR’s Best Cab Solution <span>at Your Doorstep</span></h1>
+    <div class="hero-points">
+      <div class="point"><b>🚘</b>Clean &amp; Well Maintained</div>
+      <div class="point"><b>♟</b>Experienced Drivers</div>
+      <div class="point"><b>✓</b>Safe &amp; Reliable</div>
+      <div class="point"><b>₹</b>All Inclusive Rates*</div>
+    </div>
+  </div>
+  <img class="hero-car" src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=1000&q=85" alt="Premium white taxi">
+</section>
 
-    /* Custom Glossy Teal Pill Header */
-    .teal-pill-header {
-      background: linear-gradient(180deg, #178d96 0%, #0a585f 100%);
-      box-shadow: 0 3px 8px rgba(9, 76, 82, 0.25), inset 0 1px 1px rgba(255, 255, 255, 0.35);
-    }
+<section class="section panel" id="fleet">
+  <h2 class="section-title">Our Fleet – Travel in Comfort &amp; Style</h2>
+  <div class="fleet-grid" id="fleetGrid"></div>
+</section>
 
-    /* Glossy Submit Button */
-    .glossy-teal-btn {
-      background: linear-gradient(180deg, #1a9ca6 0%, #09545b 100%);
-      box-shadow: 0 4px 12px rgba(10, 88, 95, 0.35), inset 0 1px 1px rgba(255, 255, 255, 0.4);
-      transition: all 0.2s ease;
-    }
-    .glossy-teal-btn:hover {
-      background: linear-gradient(180deg, #1fb0bb 0%, #0c6870 100%);
-      transform: translateY(-1px);
-    }
+<section class="section two-col">
+  <div class="panel" id="tours">
+    <h2 class="place-heading"><span>📍</span> Popular Tour Packages</h2>
+    <div class="place-grid" id="tourGrid"></div>
+  </div>
+  <div class="panel" id="dham">
+    <h2 class="place-heading"><span>🛕</span> Dham / Pilgrimage Tours</h2>
+    <div class="dham-grid" id="dhamGrid"></div>
+  </div>
+</section>
 
-    /* Top Nav Gradient (#004d56 to #006670) */
-    .navbar-bg {
-      background: linear-gradient(90deg, #004d56 0%, #006670 50%, #004d56 100%);
-    }
-
-    /* Hero Scenic Overlay blending India Gate, Taj Mahal & Himalayas */
-    .hero-banner-bg {
-      background:
-        linear-gradient(95deg, rgba(235, 248, 252, 0.96) 0%, rgba(226, 245, 250, 0.86) 44%, rgba(210, 238, 246, 0.4) 72%, rgba(190, 230, 242, 0.25) 100%),
-        url('https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1600&q=85') center/cover no-repeat;
-    }
-
-    /* Card hover lift */
-    .interactive-card {
-      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.22s ease;
-    }
-    .interactive-card:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 10px 22px -6px rgba(12, 107, 115, 0.25);
-      border-color: #138a94;
-    }
-
-    .selected-fleet-card {
-      border-color: #0c6b73 !important;
-      background-color: #f0fdfa !important;
-      box-shadow: 0 0 0 2px #138a94, 0 10px 20px -5px rgba(12, 107, 115, 0.25) !important;
-    }
-<!-- ... existing code ... -->
-        <!-- Tours Dropdown (All 12 Tours) -->
-        <div class="relative group">
-          <button class="flex items-center gap-1 hover:text-cyan-200 transition py-2">
-            Tours <i class="fa-solid fa-chevron-down text-xs mt-0.5"></i>
-          </button>
-          <div class="absolute left-0 top-full w-60 bg-white rounded-xl shadow-xl border border-teal-100 py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 text-slate-800 text-xs z-50 max-h-96 overflow-y-auto">
-            <a href="#tours" onclick="openPlaceModal('delhi-darshan')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Delhi Darshan</a>
-            <a href="#tours" onclick="openPlaceModal('mathura-vrindavan')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Mathura Vrindavan</a>
-            <a href="#tours" onclick="openPlaceModal('agra')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Agra (Taj Mahal)</a>
-            <a href="#tours" onclick="openPlaceModal('jaipur')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Jaipur (Rajasthan)</a>
-            <a href="#tours" onclick="openPlaceModal('chandigarh-punjab')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Chandigarh & Punjab</a>
-            <a href="#tours" onclick="openPlaceModal('himachal')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Himachal Pradesh</a>
-            <a href="#tours" onclick="openPlaceModal('shimla-manali')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Shimla Manali</a>
-            <a href="#tours" onclick="openPlaceModal('mussoorie-dehradun')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Mussoorie Dehradun</a>
-            <a href="#tours" onclick="openPlaceModal('haridwar-rishikesh')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Haridwar Rishikesh</a>
-            <a href="#tours" onclick="openPlaceModal('jim-corbett')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Jim Corbett (National Park)</a>
-            <a href="#tours" onclick="openPlaceModal('ranikhet-kainchi')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Ranikhet Kainchi Dham</a>
-            <a href="#tours" onclick="openPlaceModal('bhimtal-nainital')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Bhimtal Nainital</a>
-          </div>
-        </div>
-
-        <!-- Dham Dropdown (All 7 Dham Yatras) -->
-        <div class="relative group">
-          <button class="flex items-center gap-1 hover:text-cyan-200 transition py-2">
-            Dham <i class="fa-solid fa-chevron-down text-xs mt-0.5"></i>
-          </button>
-          <div class="absolute left-0 top-full w-56 bg-white rounded-xl shadow-xl border border-teal-100 py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 text-slate-800 text-xs z-50">
-            <a href="#dham" onclick="openPlaceModal('khatu-shyam')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Khatu Shyam Ji</a>
-            <a href="#dham" onclick="openPlaceModal('salasar-balaji')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Salasar Balaji</a>
-            <a href="#dham" onclick="openPlaceModal('mehndipur-balaji')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Mehndipur Balaji</a>
-            <a href="#dham" onclick="openPlaceModal('kela-devi')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Kela Devi Temple</a>
-            <a href="#dham" onclick="openPlaceModal('ajmer-shareef')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Ajmer Shareef</a>
-            <a href="#dham" onclick="openPlaceModal('mata-purnagiri')" class="block px-4 py-1.5 hover:bg-teal-50 hover:text-tealBrand font-semibold">Mata Purnagiri</a>
-            <div class="border-t border-slate-100 my-1"></div>
-            <a href="#dham" onclick="openPlaceModal('vaishno-devi')" class="block px-4 py-1.5 hover:bg-teal-50 text-tealBrand font-bold">Vaishno Devi Yatra ★</a>
-          </div>
-        </div>
-
-        <a href="#about" class="hover:text-cyan-200 transition">About Us</a>
-      </nav>
-<!-- ... existing code ... -->
-  <!-- ==================== 4. SPLIT MIDDLE SECTION: TOURS (60%) & DHAM (40%) ==================== -->
-  <section class="max-w-[1380px] mx-auto px-3 sm:px-6 py-3">
-    <div class="flex flex-col lg:flex-row gap-4 items-stretch">
-
-      <!-- LEFT COLUMN (60%): Popular Tour Packages -->
-      <div id="tours" class="w-full lg:w-[60%] bg-white/85 backdrop-blur-sm rounded-2xl p-3.5 sm:p-4 shadow-sm border border-teal-100 flex flex-col justify-between">
-        <div class="flex items-center justify-between mb-3">
-<!-- ... existing code ... -->
-        <!-- 6x2 Grid of 12 Tour Cards -->
-        <div id="toursGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2.5">
-          <!-- Populated dynamically via JS -->
+<section class="section info-book">
+  <div>
+    <div class="panel">
+      <h2 class="place-heading"><span>◆</span> Our Transparent Rates</h2>
+      <div class="rates-about">
+        <table class="rate-table">
+          <tr><td>Maruti Dzire / Hyundai Aura</td><td>₹15 / Km</td></tr>
+          <tr><td>Maruti Ertiga</td><td>₹18 / Km</td></tr>
+          <tr><td>Kia Carens</td><td>₹20 / Km</td></tr>
+          <tr><td>Innova Crysta</td><td>₹25 / Km</td></tr>
+          <tr><td>Tempo Traveller</td><td>₹35 / Km</td></tr>
+        </table>
+        <div class="includes">
+          <div>All Inclusive – Toll, State Tax, Driver Allowance (DA)</div>
+          <div>Minimum 250 Km Running (Average Per Day)</div>
+          <div>Parking Charges Extra</div>
+          <div>Clean &amp; Comfortable Vehicles</div>
+          <div>Experienced &amp; Verified Drivers</div>
         </div>
       </div>
-
-      <!-- RIGHT COLUMN (40%): Dham / Pilgrimage Tours -->
-      <div id="dham" class="w-full lg:w-[40%] bg-white/90 backdrop-blur-sm rounded-2xl p-3.5 sm:p-4 shadow-sm border-2 border-tealBrand/35 flex flex-col justify-between">
-        <div class="flex items-center justify-between mb-3">
-          <div class="teal-pill-header text-white font-display font-bold text-base sm:text-lg px-4 py-1.5 rounded-full inline-flex items-center gap-2">
-            <i class="fa-solid fa-gopuram text-amber-300"></i>
-            Dham / Pilgrimage Tours
-          </div>
-          <span class="text-[11px] font-semibold text-tealBrand bg-teal-50 px-2.5 py-1 rounded-full border border-teal-200 hidden sm:inline-block">
-            Tap for Yatra Info
-          </span>
-        </div>
-<!-- ... existing code ... -->
-  <!-- ==================== 7. FLOATING COPY HTML HELPER BUTTON ==================== -->
-  <div class="fixed bottom-4 right-4 z-40">
-    <button
-      id="copyHtmlBtn"
-      onclick="copyFullHtmlCode()"
-      class="bg-navyDark hover:bg-tealDeep text-white text-xs font-bold px-3.5 py-2 rounded-full shadow-xl border border-teal-400/50 flex items-center gap-2 transition transform hover:scale-105 cursor-pointer"
-      title="Copy complete standalone HTML code"
-    >
-      <i class="fa-solid fa-code text-cyan-300"></i>
-      <span id="copyHtmlLabel">Copy HTML Code</span>
-    </button>
+    </div>
+    <div class="about-review">
+      <div class="panel about" id="about">
+        <h2>👥 About Us</h2>
+        <div class="about-content"><img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=400&q=80" alt="Taxi service"><p>We are a trusted travel &amp; cab service provider, working in this field since 2007. With years of rich experience, we have built a strong reputation for safe, reliable and comfortable travel. Our well-maintained fleet and professional drivers ensure a hassle-free journey every time. Your trust and satisfaction are our biggest achievement.</p></div>
+      </div>
+      <div class="panel reviews">
+        <h2>☆ Our Customer Reviews</h2>
+        <div class="score">4.8 / 5</div><div class="stars">★★★★★</div>
+        <div class="review-sites">(2,500+ Happy Customers)<br>Google&nbsp; 4.8 ⭐<br>Justdial&nbsp; 4.7 ⭐<br>Facebook&nbsp; 4.6 ⭐</div>
+      </div>
+    </div>
   </div>
+  <div class="panel booking" id="booking">
+    <h2>▦ Book Your Cab Now</h2>
+    <form id="bookingForm">
+      <input name="first" placeholder="First Name *" required>
+      <input name="last" placeholder="Last Name">
+      <input class="wide" name="pickup" placeholder="Address / Pickup Location *" required>
+      <input name="phone" type="tel" placeholder="Phone Number *" required>
+      <input name="date" type="date" required>
+      <textarea class="wide" name="details" placeholder="Trip Details / Description"></textarea>
+      <button class="submit" type="submit">➤ Submit Booking Request</button>
+    </form>
+  </div>
+</section>
 
-  <!-- ==================== 8. PLACE DETAILS MODAL (Tour & Dham Information) ==================== -->
-  <div id="placeModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/70 backdrop-blur-xs p-3 sm:p-5 overflow-y-auto" role="dialog" aria-modal="true">
-<!-- ... existing code ... -->
-    // 3. RENDER FLEET CARDS
-    function renderFleet() {
-      const grid = document.getElementById("fleetGrid");
-      grid.innerHTML = fleetData
-        .map(
-          (car) => `
-          <button
-            type="button"
-            data-car-name="${car.name}"
-            onclick="selectFleetCar('${car.name}')"
-            class="fleet-card-item interactive-card bg-white rounded-2xl p-2 border border-slate-200/90 shadow-xs flex flex-col items-center justify-between text-center cursor-pointer group"
-          >
-            <div class="w-full h-16 sm:h-18 flex items-center justify-center overflow-hidden rounded-xl bg-slate-50 mb-1.5">
-              <img
-                src="${car.img}"
-                alt="${car.name}"
-                onerror="this.src='https://placehold.co/300x160/f1f5f9/0c6b73?text=${encodeURIComponent(car.name)}'"
-                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-              />
-            </div>
-            <div class="w-full">
-              <div class="font-display font-extrabold text-xs sm:text-[13px] text-slate-900 leading-tight">
-                ${car.name}
-              </div>
-              ${
-                car.rate
-                  ? `<div class="mt-1.5 inline-block w-full bg-tealBrand text-white font-bold text-[11px] py-0.5 px-2 rounded-full shadow-xs">
-                      ${car.rate}
-                    </div>
-                    <div class="text-[9.5px] font-semibold text-tealBrand mt-0.5">${car.sub}</div>`
-                  : `<div class="text-[10.5px] font-semibold text-slate-600 mt-1 leading-tight">${car.sub}</div>`
-              }
-            </div>
-          </button>
-        `
-        )
-        .join("");
-    }
-<!-- ... existing code ... -->
-    // 7. INTERACTIVE BOOKING HELPERS (Fleet click & Tour click)
-    function selectFleetCar(carName) {
-      document.querySelectorAll(".fleet-card-item").forEach((el) => {
-        if (el.getAttribute("data-car-name") === carName) {
-          el.classList.add("selected-fleet-card");
-        } else {
-          el.classList.remove("selected-fleet-card");
-        }
-      });
+<div class="contactbar">
+  <a class="contact" href="https://wa.me/918802467515" target="_blank"><span class="wa">◉</span><span><small>Gurgaon</small><strong>8802467515</strong></span></a>
+  <a class="contact" href="https://wa.me/918743068246" target="_blank"><span class="wa">◉</span><span><small>East Delhi / Noida</small><strong>8743068246</strong></span></a>
+  <a class="contact" href="https://wa.me/919650277624" target="_blank"><span class="wa">◉</span><span><small>South / North Delhi</small><strong>9650277624</strong></span></a>
+  <a class="chatbtn" href="https://wa.me/918802467515" target="_blank">🟢 Chat on WhatsApp</a>
+</div>
+<footer>Powered by <strong>Excellent Taxi Services</strong> · <a href="https://cabonline.in">www.cabonline.in</a></footer>
 
-      const tag = document.getElementById("selectedCarTag");
-      tag.textContent = `Selected: ${carName}`;
-      tag.classList.remove("hidden");
+<div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" aria-label="Close" onclick="closeModal()">×</button>
+    <img id="modalImage" src="" alt="">
+    <div class="modal-body"><h2 id="modalTitle"></h2><p id="modalText"></p><ul id="modalList"></ul><div class="modal-actions"><a href="#booking" onclick="closeModal()">Book this trip</a><a href="https://wa.me/918802467515" target="_blank">WhatsApp enquiry</a></div></div>
+  </div>
+</div>
 
-      const detailsBox = document.getElementById("tripDetails");
-      const currentVal = detailsBox.value.trim();
-      if (!currentVal.includes(carName)) {
-        detailsBox.value = currentVal
-          ? `Preferred Vehicle: ${carName} | ${currentVal}`
-          : `Preferred Vehicle: ${carName} - `;
-      }
-
-      const bookingSec = document.getElementById("booking-section");
-      bookingSec.scrollIntoView({ behavior: "smooth", block: "center" });
-      setTimeout(() => document.getElementById("firstName").focus(), 450);
-    }
-<!-- ... existing code ... -->
-    // 9. MOBILE MENU TOGGLE, DEFAULT MIN DATE & COPY FULL HTML HELPER
-    document.getElementById("mobileMenuBtn").addEventListener("click", function () {
-      document.getElementById("mobileMenu").classList.toggle("hidden");
-    });
-
-    function copyFullHtmlCode() {
-      const fullHtml = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
-      const tempArea = document.createElement("textarea");
-      tempArea.value = fullHtml;
-      tempArea.style.position = "fixed";
-      tempArea.style.opacity = "0";
-      document.body.appendChild(tempArea);
-      tempArea.select();
-      try {
-        document.execCommand("copy");
-        const label = document.getElementById("copyHtmlLabel");
-        label.textContent = "Copied Full HTML!";
-        setTimeout(() => {
-          label.textContent = "Copy HTML Code";
-        }, 2200);
-      } catch (err) {
-        console.error("Copy failed", err);
-      }
-      document.body.removeChild(tempArea);
-    }
-
-    // Set today's date as minimum selectable travel date
-    const todayISO = new Date().toISOString().split("T")[0];
-    document.getElementById("travelDate").setAttribute("min", todayISO);
-
-    // Initialize sections on load
-    renderFleet();
-    renderTours();
-    renderDham();
-  </script>
-</body>
-                                                                  </html>
+<script>
+const tours=[
+["Delhi Darshan","https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=500&q=80","Explore India Gate, Red Fort, Qutub Minar, Lotus Temple and other famous Delhi landmarks.","Suggested sightseeing: India Gate, Red Fort, Qutub Minar, Humayun’s Tomb, Lotus Temple."],
+["Mathura Vrindavan","https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=500&q=80","Visit the sacred towns associated with Shri Krishna, with time for temples and ghats.","Places: Shri Krishna Janmabhoomi, Banke Bihari Temple, Prem Mandir, ISKCON, Vishram Ghat."],
+["Agra (Taj Mahal)","https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=500&q=80","Discover Agra’s Mughal heritage and the world-famous Taj Mahal.","Places: Taj Mahal, Agra Fort, Mehtab Bagh. Monument tickets and guide charges may be extra."],
+["Jaipur (Rajasthan)","https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=500&q=80","Enjoy Jaipur’s forts, palaces, colourful markets and Rajasthani culture.","Places: Hawa Mahal, Amber Fort, City Palace, Jantar Mantar, Jal Mahal."],
+["Chandigarh & Punjab","https://images.unsplash.com/photo-1588096344356-6e9e2c2f3a0a?auto=format&fit=crop&w=500&q=80","A relaxed trip covering Chandigarh attractions and selected Punjab destinations.","Places may include Rock Garden, Sukhna Lake, Rose Garden and destinations planned with you."],
+["Himachal Pradesh","https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=500&q=80","Scenic mountain journeys through Himachal’s valleys, hill towns and viewpoints.","Route and sightseeing can be customised for your travel dates."],
+["Shimla Manali","https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=500&q=80","A popular hill holiday with mountain views, markets and nature stops.","Shimla: Mall Road, The Ridge, Kufri. Manali: Hadimba Temple, Old Manali, Solang Valley (season permitting)."],
+["Mussoorie Dehradun","https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=500&q=80","Enjoy the hills of Mussoorie and the attractions around Dehradun.","Places: Mall Road, Gun Hill, Kempty Falls, Sahastradhara, Robber’s Cave."],
+["Haridwar Rishikesh","https://images.unsplash.com/photo-1609947017136-9daf6f3e7a7b?auto=format&fit=crop&w=500&q=80","Visit the Ganga ghats, temples and spiritual attractions of Haridwar and Rishikesh.","Places: Har Ki Pauri, Ganga Aarti, Ram Jhula, Laxman Jhula area, Triveni Ghat."],
+["Jim Corbett","https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=500&q=80","Plan a nature getaway near Jim Corbett National Park.","Safari permits, zones and availability are subject to official park rules and booking."],
+["Ranikhet Kainchi Dham","https://images.unsplash.com/photo-1595815771614-ade9d8f8b3b9?auto=format&fit=crop&w=500&q=80","A peaceful Kumaon trip combining Kainchi Dham and the hill scenery of Ranikhet.","Places: Neem Karoli Baba Ashram (Kainchi Dham), Ranikhet viewpoints, local temples."],
+["Bhimtal Nainital","https://images.unsplash.com/photo-1594636797933-d0501ba2fe65?auto=format&fit=crop&w=500&q=80","Explore the lakes and viewpoints of Nainital and Bhimtal.","Places: Naini Lake, Naina Devi Temple, Snow View (weather permitting), Bhimtal Lake."]
+];
+const dhams=[
+["Khatu Shyam Ji","https://images.unsplash.com/photo-1606293926075-69a00dbde1bf?auto=format&fit=crop&w=500&q=80","A devotional journey to the revered Khatu Shyam Ji temple in Rajasthan.","Temple visit and local arrangements; darshan queues depend on temple conditions."],
+["Salasar Balaji","https://images.unsplash.com/photo-1604608672516-7f7f8f3c4a4c?auto=format&fit=crop&w=500&q=80","Visit the famous Salasar Balaji Hanuman temple.","Travel plan can be combined with Khatu Shyam Ji on request."],
+["Mehndipur Balaji","https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=500&q=80","A pilgrimage to the well-known Mehndipur Balaji temple in Rajasthan.","Please follow temple guidance and local rules during your visit."],
+["Kela Devi Temple","https://images.unsplash.com/photo-1609947017136-9daf6f3e7a7b?auto=format&fit=crop&w=500&q=80","Visit Kaila Devi Temple, a major pilgrimage destination in Karauli district.","Route and stopovers can be planned according to your schedule."],
+["Ajmer Shareef","https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=500&q=80","A visit to the revered Ajmer Sharif Dargah.","Respect local customs and check visitor guidance before travel."],
+["Mata Purnagiri","https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=500&q=80","Plan a yatra to Maa Purnagiri in Uttarakhand.","The hill route and seasonal conditions may affect travel time."],
+["Vaishno Devi Yatra","https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=500&q=80","Travel to Katra for the Mata Vaishno Devi pilgrimage.","Yatra registration, permits and onward arrangements are subject to Shrine Board rules."]
+];
+const fleet=[
+["Maruti Dzire","₹15 / Km","All Inclusive*","https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=500&q=80","Comfortable sedan for airport transfers, local travel and outstation trips.","Up to 4 passengers. Rate shown: ₹15/km."],
+["Hyundai Aura","₹15 / Km","All Inclusive*","https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=500&q=80","A comfortable sedan option for city and highway journeys.","Up to 4 passengers. Rate shown: ₹15/km."],
+["Maruti Ertiga","₹18 / Km","All Inclusive*","https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=500&q=80","A spacious family vehicle with flexible luggage space.","6–7 passengers. Rate shown: ₹18/km."],
+["Kia Carens","₹20 / Km","All Inclusive*",
