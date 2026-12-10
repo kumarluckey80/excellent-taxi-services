@@ -162,3 +162,120 @@ const fleet=[
 ["Hyundai Aura","₹15 / Km","All Inclusive*","https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=500&q=80","A comfortable sedan option for city and highway journeys.","Up to 4 passengers. Rate shown: ₹15/km."],
 ["Maruti Ertiga","₹18 / Km","All Inclusive*","https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=500&q=80","A spacious family vehicle with flexible luggage space.","6–7 passengers. Rate shown: ₹18/km."],
 ["Kia Carens","₹20 / Km","All Inclusive*",
+   <tr><td>Innova Crysta</td><td>₹25 / Km</td></tr>
+          <tr><td>Tempo Traveller</td><td>₹35 / Km</td></tr>
+        </table>
+        <div class="includes">
+          <div>All Inclusive – Toll, State Tax, Driver Allowance (DA)</div>
+          <div>Minimum 250 Km Running (Average Per Day)</div>
+          <div>Parking Charges Extra</div>
+          <div>Clean &amp; Comfortable Vehicles</div>
+          <div>Experienced &amp; Verified Drivers</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-review">
+      <div class="panel about" id="about">
+        <h2>👥 About Us</h2>
+        <div class="about-content"><img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=400&q=80" alt="Taxi service"><p>We are a trusted travel &amp; cab service provider, working in this field since 2007. With years of rich experience, we have built a strong reputation for safe, reliable and comfortable travel. Our well-maintained fleet and professional drivers ensure a hassle-free journey every time. Your trust and satisfaction are our biggest achievement.</p></div>
+      </div>
+      <div class="panel reviews">
+        <h2>☆ Our Customer Reviews</h2>
+        <div class="score">4.8 / 5</div><div class="stars">★★★★★</div>
+        <div class="review-sites">(2,500+ Happy Customers)<br>Google&nbsp; 4.8 ⭐<br>Justdial&nbsp; 4.7 ⭐<br>Facebook&nbsp; 4.6 ⭐</div>
+      </div>
+    </div>
+  </div>
+  <div class="panel booking" id="booking">
+    <h2>▦ Book Your Cab Now</h2>
+    <form id="bookingForm">
+      <input name="first" placeholder="First Name *" required>
+      <input name="last" placeholder="Last Name">
+      <input class="wide" name="pickup" placeholder="Address / Pickup Location *" required>
+      <input name="phone" type="tel" placeholder="Phone Number *" required>
+      <input name="date" type="date" required>
+      <textarea class="wide" name="details" placeholder="Trip Details / Description"></textarea>
+      <button class="submit" type="submit">➤ Submit Booking Request</button>
+    </form>
+  </div>
+</section>
+
+<div class="contactbar">
+  <a class="contact" href="https://wa.me/918802467515" target="_blank"><span class="wa">◉</span><span><small>Gurgaon</small><strong>8802467515</strong></span></a>
+  <a class="contact" href="https://wa.me/918743068246" target="_blank"><span class="wa">◉</span><span><small>East Delhi / Noida</small><strong>8743068246</strong></span></a>
+  <a class="contact" href="https://wa.me/919650277624" target="_blank"><span class="wa">◉</span><span><small>South / North Delhi</small><strong>9650277624</strong></span></a>
+  <a class="chatbtn" href="https://wa.me/918802467515" target="_blank">🟢 Chat on WhatsApp</a>
+</div>
+<footer>Powered by <strong>Excellent Taxi Services</strong> · <a href="https://cabonline.in">www.cabonline.in</a></footer>
+
+<div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="close" aria-label="Close" onclick="closeModal()">×</button>
+    <img id="modalImage" src="" alt="">
+    <div class="modal-body"><h2 id="modalTitle"></h2><p id="modalText"></p><ul id="modalList"></ul><div class="modal-actions"><a href="#booking" onclick="closeModal()">Book this trip</a><a href="https://wa.me/918802467515" target="_blank">WhatsApp enquiry</a></div></div>
+  </div>
+</div>
+
+<script>
+const tours=[
+["Delhi Darshan","https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=500&q=80","Explore India Gate, Red Fort, Qutub Minar, Lotus Temple and other famous Delhi landmarks.","Suggested sightseeing: India Gate, Red Fort, Qutub Minar, Humayun’s Tomb, Lotus Temple."],
+["Mathura Vrindavan","https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=500&q=80","Visit the sacred towns associated with Shri Krishna, with time for temples and ghats.","Places: Shri Krishna Janmabhoomi, Banke Bihari Temple, Prem Mandir, ISKCON, Vishram Ghat."],
+["Agra (Taj Mahal)","https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=500&q=80","Discover Agra’s Mughal heritage and the world-famous Taj Mahal.","Places: Taj Mahal, Agra Fort, Mehtab Bagh. Monument tickets and guide charges may be extra."],
+["Jaipur (Rajasthan)","https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=500&q=80","Enjoy Jaipur’s forts, palaces, colourful markets and Rajasthani culture.","Places: Hawa Mahal, Amber Fort, City Palace, Jantar Mantar, Jal Mahal."],
+["Chandigarh & Punjab","https://images.unsplash.com/photo-1588096344356-6e9e2c2f3a0a?auto=format&fit=crop&w=500&q=80","A relaxed trip covering Chandigarh attractions and selected Punjab destinations.","Places may include Rock Garden, Sukhna Lake, Rose Garden and destinations planned with you."],
+["Himachal Pradesh","https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=500&q=80","Scenic mountain journeys through Himachal’s valleys, hill towns and viewpoints.","Route and sightseeing can be customised for your travel dates."],
+["Shimla Manali","https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=500&q=80","A popular hill holiday with mountain views, markets and nature stops.","Shimla: Mall Road, The Ridge, Kufri. Manali: Hadimba Temple, Old Manali, Solang Valley (season permitting)."],
+["Mussoorie Dehradun","https://images.unsplash.com/photo-1597074866923-dc0589150358?auto=format&fit=crop&w=500&q=80","Enjoy the hills of Mussoorie and the attractions around Dehradun.","Places: Mall Road, Gun Hill, Kempty Falls, Sahastradhara, Robber’s Cave."],
+["Haridwar Rishikesh","https://images.unsplash.com/photo-1609947017136-9daf6f3e7a7b?auto=format&fit=crop&w=500&q=80","Visit the Ganga ghats, temples and spiritual attractions of Haridwar and Rishikesh.","Places: Har Ki Pauri, Ganga Aarti, Ram Jhula, Laxman Jhula area, Triveni Ghat."],
+["Jim Corbett","https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=500&q=80","Plan a nature getaway near Jim Corbett National Park.","Safari permits, zones and availability are subject to official park rules and booking."],
+["Ranikhet Kainchi Dham","https://images.unsplash.com/photo-1595815771614-ade9d8f8b3b9?auto=format&fit=crop&w=500&q=80","A peaceful Kumaon trip combining Kainchi Dham and the hill scenery of Ranikhet.","Places: Neem Karoli Baba Ashram (Kainchi Dham), Ranikhet viewpoints, local temples."],
+["Bhimtal Nainital","https://images.unsplash.com/photo-1594636797933-d0501ba2fe65?auto=format&fit=crop&w=500&q=80","Explore the lakes and viewpoints of Nainital and Bhimtal.","Places: Naini Lake, Naina Devi Temple, Snow View (weather permitting), Bhimtal Lake."]
+];
+const dhams=[
+["Khatu Shyam Ji","https://images.unsplash.com/photo-1606293926075-69a00dbde1bf?auto=format&fit=crop&w=500&q=80","A devotional journey to the revered Khatu Shyam Ji temple in Rajasthan.","Temple visit and local arrangements; darshan queues depend on temple conditions."],
+["Salasar Balaji","https://images.unsplash.com/photo-1604608672516-7f7f8f3c4a4c?auto=format&fit=crop&w=500&q=80","Visit the famous Salasar Balaji Hanuman temple.","Travel plan can be combined with Khatu Shyam Ji on request."],
+["Mehndipur Balaji","https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=500&q=80","A pilgrimage to the well-known Mehndipur Balaji temple in Rajasthan.","Please follow temple guidance and local rules during your visit."],
+["Kela Devi Temple","https://images.unsplash.com/photo-1609947017136-9daf6f3e7a7b?auto=format&fit=crop&w=500&q=80","Visit Kaila Devi Temple, a major pilgrimage destination in Karauli district.","Route and stopovers can be planned according to your schedule."],
+["Ajmer Shareef","https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=500&q=80","A visit to the revered Ajmer Sharif Dargah.","Respect local customs and check visitor guidance before travel."],
+["Mata Purnagiri","https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=500&q=80","Plan a yatra to Maa Purnagiri in Uttarakhand.","The hill route and seasonal conditions may affect travel time."],
+["Vaishno Devi Yatra","https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=500&q=80","Travel to Katra for the Mata Vaishno Devi pilgrimage.","Yatra registration, permits and onward arrangements are subject to Shrine Board rules."]
+];
+const fleet=[
+["Maruti Dzire","₹15 / Km","All Inclusive*","https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=500&q=80","Comfortable sedan for airport transfers, local travel and outstation trips.","Up to 4 passengers. Rate shown: ₹15/km."],
+["Hyundai Aura","₹15 / Km","All Inclusive*","https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=500&q=80","A comfortable sedan option for city and highway journeys.","Up to 4 passengers. Rate shown: ₹15/km."],
+["Maruti Ertiga","₹18 / Km","All Inclusive*","https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=500&q=80","A spacious family vehicle with flexible luggage space.","6–7 passengers. Rate shown: ₹18/km."],
+["Kia Carens","₹20 / Km","All Inclusive*","https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=500&q=80","A comfortable multi-purpose family vehicle for longer trips.","6–7 passengers. Rate shown: ₹20/km."],
+["Innova Crysta","₹25 / Km","All Inclusive*","https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=500&q=80","Premium comfort for family holidays and outstation travel.","6–7 passengers. Rate shown: ₹25/km."],
+["Innova Hycross","On Request","","https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=500&q=80","Premium hybrid MPV option, subject to availability.","Capacity and fare confirmed at booking."],
+["Hatchback (Swift/Similar)","On Request","","https://images.unsplash.com/photo-1502877280014-3d8e6d6b5c7f?auto=format&fit=crop&w=500&q=80","Compact car for everyday city rides and short journeys.","Vehicle model and fare confirmed at booking."],
+["Urbania (17 Seater)","On Request","","https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=500&q=80","Group travel option for larger families and organised trips.","17-seater category; availability and fare confirmed."],
+["Tempo Traveller","₹35 / Km","All Inclusive*","https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=500&q=80","Suitable for group tours, family outings and pilgrimage travel.","12/17/26-seater options; confirm exact vehicle and fare."],
+["Bus (28/35/45 Seater)","On Request","","https://images.unsplash.com/photo-1566933293069-b55c7f326dd6?auto=format&fit=crop&w=500&q=80","Bus options for group tours, events and outstation journeys.","28/35/45-seater categories; fare on request."]
+];
+function cardHTML(item,kind){const image=kind==='fleet'?item[3]:item[1];return `<button class="${kind==='fleet'?'fleet-card':'place-card'}" type="button" onclick="openDetail('${kind}','${encodeURIComponent(item[0])}')"><img src="${image}" alt="${item[0]}" loading="lazy"><strong>${item[0]}</strong>${kind==='fleet'?`<span class="rate">${item[1]||'On Request'}</span><div class="subrate">${item[2]||''}</div>`:''}</button>`}
+document.getElementById('tourGrid').innerHTML=tours.map(x=>cardHTML(x,'tour')).join('');
+document.getElementById('dhamGrid').innerHTML=dhams.map(x=>cardHTML(x,'dham')).join('');
+document.getElementById('fleetGrid').innerHTML=fleet.map(x=>cardHTML(x,'fleet')).join('');
+function openDetail(kind,name){
+ name=decodeURIComponent(name);
+ const list=kind==='tour'?tours:kind==='dham'?dhams:fleet;
+ const item=list.find(x=>x[0]===name);if(!item)return;
+ const isFleet=kind==='fleet';document.getElementById('modalImage').src=isFleet?item[3]:item[1];
+ document.getElementById('modalImage').alt=item[0];document.getElementById('modalTitle').textContent=item[0];
+ document.getElementById('modalText').textContent=isFleet?item[4]:item[2];
+ const details=isFleet?item[5]:item[3];
+ document.getElementById('modalList').innerHTML=`<li>${details}</li><li>For fare, availability and a customised itinerary, contact Excellent Taxi Services.</li>`;
+ document.getElementById('detailModal').classList.add('show');document.body.style.overflow='hidden';
+}
+function closeModal(){document.getElementById('detailModal').classList.remove('show');document.body.style.overflow=''}
+document.getElementById('detailModal').addEventListener('click',e=>{if(e.target.id==='detailModal')closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+const today=new Date();document.querySelector('input[name="date"]').min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById('bookingForm').addEventListener('submit',function(e){
+ e.preventDefault();const f=new FormData(this);
+ const msg=`Cab Booking Request%0AName: ${f.get('first')} ${f.get('last')||''}%0APickup: ${f.get('pickup')}%0APhone: ${f.get('phone')}%0ATravel Date: ${f.get('date')}%0ATrip Details: ${f.get('details')||'Not specified'}`;
+ window.open('https://wa.me/918802467515?text='+msg,'_blank');
+});
+</script>
+</body>
+</html>
